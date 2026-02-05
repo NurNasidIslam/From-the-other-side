@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta content="From the Other Side - recording paranormal sightings" name="description" />
+    <link href="/index.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Frijole&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>From the Other Side: Upload</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="top-header">
+        <img alt="site logo" class="logo-img" src="/images/candle-logo.svg" />
+        <nav id="main-navigation">
+          <ul role="list">
+            <li role="listitem"><a href="/">Home</a></li>
+            <li role="listitem"><a href="/sightings.html">Read</a></li>
+            <li role="listitem"><a href="/upload-sighting.html">Upload</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="site-header">
+        <a class="site-title-page" href="/">From the Other Side</a>
+      </div>
+    </header>
+    <main aria-labelledby="form-title" class="form-container">
+      <h1 class="form-title" id="form-title">Add A New Sighting</h1>
+      <form id="eventForm">
+        <!-- Title Field -->
+        <label class="lab-title" for="title">Title:</label>
+        <input
+          class="input-title"
+          id="title"
+          name="title"
+          placeholder="A ghostly encounter"
+          type="text"
+        />
+
+        <!-- Textarea Field -->
+        <label class="lab-details" for="details">Details:</label>
+        <textarea
+          class="input-details"
+          id="details"
+          name="details"
+          placeholder="I was trying to get to sleep when..."
+          rows="5"
+        ></textarea>
+        <!-- Time/Date Field -->
+        <label class="lab-date-time" for="datetime">Time/Date:</label>
+        <input class="input-date-time" id="datetime" name="datetime" type="datetime-local" />
+        <!-- Location Field -->
+        <label class="lab-location" for="location">Location:</label>
+        <input
+          class="input-location"
+          id="location"
+          name="location"
+          placeholder="London, UK"
+          type="text"
+        />
+
+        <!-- Submit Button -->
+        <button class="submit-btn" type="submit">submit</button>
+        <div class="form-message">
+          <p class="form-message-text">
+            All sightings will be published on our <a href="./sightings.html">sightings</a> page.
+          </p>
+        </div>
+      </form>
+    </main>
+
+    <footer>
+      <p>&copy; From The Other Side. All rights reserved.</p>
+    </footer>
+    <script src="upload-sighting.js" type="module"></script>
+  </body>
+</html>
